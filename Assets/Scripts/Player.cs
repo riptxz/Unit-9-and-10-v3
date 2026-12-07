@@ -7,12 +7,10 @@ public class Player : MonoBehaviour
 
     public bool isGrounded;
 
-    public float jumpPower = 5f;
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        isGrounded = true;
     }
 
     // Update is called once per frame
@@ -23,7 +21,7 @@ public class Player : MonoBehaviour
 
     public void MoveLeft()
     {
-        if(spaceMan.position.z > 45.5f)
+        if(spaceMan.position.z > 46.32f)
         {
             spaceMan.position += new Vector3(0, 0, -2f);
         }
@@ -32,7 +30,7 @@ public class Player : MonoBehaviour
 
     public void MoveRight()
     {
-        if(spaceMan.position.z < 50.5f)
+        if(spaceMan.position.z < 50f)
         {
             spaceMan.position += new Vector3(0, 0, 2f);
         } 
@@ -40,18 +38,23 @@ public class Player : MonoBehaviour
 
     public void Jump()
     {
-        if(isGrounded)
+        if(isGrounded == true)
         {
             rb.linearVelocity = new Vector3(0, 5, 0);
+            isGrounded = false;
+            Debug.Log(isGrounded);
         }
+
+        
+        
     }
 
-    private void OnCollisionEnter(Collision col)
+    public void OnCollisionEnter(Collision col)
     {
         if(col.gameObject.tag == "Path")
         {
-            Debug.Log("Grounded");
             isGrounded = true;
+            Debug.Log(isGrounded);
         }
     }
 
