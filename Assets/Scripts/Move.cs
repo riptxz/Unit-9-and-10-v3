@@ -19,6 +19,7 @@ public class Move : MonoBehaviour
     {
         if(other.gameObject.CompareTag("Destroy"))
         {
+            Debug.Log("Collided");
             Destroy(gameObject);
         }
     }

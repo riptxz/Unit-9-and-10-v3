@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
@@ -10,7 +11,7 @@ public class Player : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        isGrounded = true;
+        
     }
 
     // Update is called once per frame
@@ -40,12 +41,10 @@ public class Player : MonoBehaviour
     {
         if(isGrounded == true)
         {
-            rb.linearVelocity = new Vector3(0, 5, 0);
+            rb.linearVelocity = new Vector3(0, 6, 0);
             isGrounded = false;
             Debug.Log(isGrounded);
         }
-
-        
         
     }
 
@@ -56,7 +55,9 @@ public class Player : MonoBehaviour
             isGrounded = true;
             Debug.Log(isGrounded);
         }
+        
     }
+
 
 
 }

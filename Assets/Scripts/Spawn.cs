@@ -8,7 +8,6 @@ public class Spawn : MonoBehaviour
     public GameObject pathPrefab1;
     public GameObject pathPrefab2;
     public GameObject pathPrefab3;
-    public GameObject pathPrefab4;
 
     public bool canSpawn;
 
@@ -44,12 +43,6 @@ public class Spawn : MonoBehaviour
         if (RandomNum == 2 && canSpawn)
         {
             Instantiate(pathPrefab3 , new Vector3(-3.94f, 29.15256f, 49.34f), Quaternion.identity);
-            canSpawn = false;
-        }
-
-        if (RandomNum == 3 && canSpawn)
-        {
-            Instantiate(pathPrefab4, new Vector3(-3.94f, 29.15256f, 49.34f), Quaternion.identity);
             canSpawn = false;
         }
 

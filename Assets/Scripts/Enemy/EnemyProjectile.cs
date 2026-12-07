@@ -27,7 +27,7 @@ public class EnemyProjectile : Enemy
     {
         shootCooldown += Time.deltaTime;
 
-        if (shootCooldown > 2)
+        if (shootCooldown > 4)
         {
             GameObject enemyprojectile = Instantiate(enemyProjectile, transform.position, Quaternion.identity);
             projectileRb = enemyprojectile.GetComponent<Rigidbody>();

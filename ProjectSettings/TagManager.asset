@@ -8,6 +8,8 @@ TagManager:
   - Destroy
   - DestroyProj
   - Path
+  - Ground
+  - Obstacle
   layers:
   - Default
   - TransparentFX

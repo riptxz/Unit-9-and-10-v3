@@ -14,9 +14,9 @@ public class DestroyProjectile : MonoBehaviour
         
     }
 
-    private void OnTriggerEnter(Collider other)
+    public void OnCollisionEnter(Collision col)
     {
-        if(other.gameObject.CompareTag("DestroyProj"))
+        if(col.gameObject.tag == "Obstacle")
         {
             Destroy(gameObject);
         }
