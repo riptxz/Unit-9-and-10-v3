@@ -14,11 +14,12 @@ public class DestroyProjectile : MonoBehaviour
         
     }
 
-    public void OnCollisionEnter(Collision col)
+    public void OnCollisionEnter(Collision collision)
     {
-        if(col.gameObject.tag == "Obstacle")
+        if(collision.gameObject.tag == "Obstacle")
         {
             Destroy(gameObject);
         }
     }
 }
+

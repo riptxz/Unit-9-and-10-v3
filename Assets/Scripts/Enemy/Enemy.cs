@@ -25,11 +25,11 @@ public class Enemy : MonoBehaviour
         Instantiate(gameObject);
     }
 
-    protected virtual void OnTriggerEnter(Collider other)
-    {
-        if(other.gameObject.CompareTag("DestroyProj"))
-        {
-            Destroy(gameObject);
-        }
-    }
+    //protected virtual void OnTriggerEnter(Collider other)
+    //{
+    //    if(other.gameObject.CompareTag("DestroyProj"))
+    //    {
+    //        Destroy(gameObject);
+    //    }
+    //}
 }

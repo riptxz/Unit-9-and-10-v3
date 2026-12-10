@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class Player : MonoBehaviour
 {
@@ -54,6 +55,11 @@ public class Player : MonoBehaviour
         {
             isGrounded = true;
             Debug.Log(isGrounded);
+        }
+
+        if(col.gameObject.tag == "Projectile" || col.gameObject.tag == "Obstacle" || col.gameObject.tag == "Enemy")
+        {
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }
         
     }
