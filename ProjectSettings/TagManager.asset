@@ -10,6 +10,9 @@ TagManager:
   - Path
   - Ground
   - Obstacle
+  - Projectile
+  - SpawnLevel
+  - Enemy
   layers:
   - Default
   - TransparentFX

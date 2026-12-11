@@ -4,7 +4,7 @@ using UnityEngine;
 public class SpawnLevel : MonoBehaviour
 {
     public GameObject enviromentPrefab;
-    bool canSpawn;
+    bool canSpawnLevel;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -15,10 +15,10 @@ public class SpawnLevel : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(canSpawn)
+        if(canSpawnLevel)
         {
             Instantiate(enviromentPrefab, new Vector3(-69.3f, 2.2f, 39.3f), Quaternion.identity);
-            canSpawn = false;
+            canSpawnLevel = false;
         }
     }
 
@@ -27,7 +27,7 @@ public class SpawnLevel : MonoBehaviour
         if (other.gameObject.CompareTag("SpawnLevel"))
         {
             Debug.Log("Spawned");
-            canSpawn = true;
+            canSpawnLevel = true;
         }
     }
 }
